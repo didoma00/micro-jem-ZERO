@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Project Path="Assembly-CSharp.csproj" />
+<<<<<<< HEAD
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+=======
+>>>>>>> dido
+</Solution>
